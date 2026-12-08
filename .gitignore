@@ -1,23 +1,6 @@
 /.idea
 /.vscode
-/exam practices
-/hw
 /out
-/ppj 5 s38713
-/ppj 6 s38713
-/ppj 7 s38713
 /ppj.iml
-/ppj10 s38713
-/ppj11 s38713
-/ppj12 s38713
-/ppj15_s38713
-/ppj16 s38713
-/PPJ17 S38713
-/ppj18 s38713
-/ppj19 s38713
-/ppj21 s38713
-/ppj8 s38713
-/ppj9 s38713
-/revision for exam 2
-/revision for midterm exam1
+*.class
 /robotix

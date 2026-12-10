@@ -1,6 +1,7 @@
 import java.util.Scanner;
 import java.util.Arrays;
 void main(){
+
 Scanner sca = new Scanner(System.in);
 
 int task_no = sca.nextInt();
@@ -111,4 +112,8 @@ public static int binSearchRec(int[] a, int what, int from, int to) {
     if(a[mid] < what) return binSearchRec(a, what, mid + 1, to);
 
     return binSearchRec(a, what, from, mid -1);
+}
+
+void task4(){
+    
 }

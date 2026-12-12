@@ -1,3 +1,4 @@
+package task1;
 public class Circle {
     
     private double radius;
@@ -22,7 +23,7 @@ public class Circle {
 
     @Override
     public String toString(){
-        return "Radius[" + radius + "]";
+        return "Circle[" + radius + "]";
     }
 
     public Square getCircumscribedSquare(){

@@ -1,3 +1,4 @@
+package task1;
 public class Square {
 
     private double side;
@@ -20,7 +21,7 @@ public class Square {
 
     @Override
     public String toString(){
-        return "Side["+ side+"]";
+        return "Square["+ side+"]";
     }
 
     public Circle getInscribedCircle(){
